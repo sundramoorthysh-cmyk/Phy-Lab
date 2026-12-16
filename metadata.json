@@ -1,0 +1,6 @@
+{
+  "name": "Physics Virtual Laboratory",
+  "description": "Interactive undergraduate Physics Virtual Laboratory featuring P-N Junction Diode Characteristics simulation, real-time carrier visualization, observation tables, Recharts V-I analysis, and print-ready lab reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
